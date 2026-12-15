@@ -108,6 +108,8 @@ Complete 50–950 ramps for building extended palettes. The semantic tokens abov
 
 **Shuttle Gray 150** `#dcdfe5` sits between 100 and 200. It exists for field borders and dividers in the PFA design system and is not part of the regular 50–950 ramp.
 
+**Brand Pink 25** `#fbf9fa` sits above 50: the brand pink's hue at 20% saturation and 98% lightness, a near-white. It exists for the page background of website pages whose content sits on white cards (the shop's product page, the blog, the medicine pages, the grey sections of the home and landing pages) and is not part of the regular 50–950 ramp.
+
 ---
 
 ## 2. Logo
